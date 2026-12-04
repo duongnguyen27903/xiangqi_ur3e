@@ -1,0 +1,5 @@
+# Windows x64 and Ubuntu x86_64 are supported by current ur-rtde wheels.
+ur-rtde>=1.6.5,<2
+PyYAML>=6.0
+websocket-client>=1.8
+python-dotenv>=1.0

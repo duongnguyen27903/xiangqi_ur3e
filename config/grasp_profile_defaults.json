@@ -1,0 +1,9 @@
+{
+  "open_mm": 40,
+  "close_mm": 33,
+  "observed_hold_mm": 35,
+  "observed_release_mm": 39,
+  "speed_mm_s": 120,
+  "force_percent": 30,
+  "status": "experimental_defaults_only_not_calibration"
+}

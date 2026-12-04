@@ -1,0 +1,68 @@
+{
+  "source": "Apicoo Manual SG.2.1, 2026-05-05, printed pages 40-67",
+  "firmware_expected": [
+    2,
+    4,
+    6
+  ],
+  "serial_defaults_from_previous_connection": {
+    "port": "COM3",
+    "slave": 2,
+    "baud": 115200,
+    "parity": "N",
+    "stopbits": 1
+  },
+  "input_fc04": {
+    "info": 0,
+    "position": 1,
+    "speed": 2,
+    "rms": 3,
+    "error": 4,
+    "motion": 5,
+    "obj": 6,
+    "emcy": 7,
+    "vbus": 8,
+    "ibus": 9,
+    "version_start": 256
+  },
+  "holding_fc03_fc06_fc16": {
+    "emcy": 0,
+    "position": 1,
+    "speed": 2,
+    "accel": 3,
+    "force": 4,
+    "deform": 5,
+    "collision": 6,
+    "mode": 257,
+    "offset": 266,
+    "ocp": 272,
+    "uncaged": 273,
+    "hold": 274,
+    "decay": 275
+  },
+  "object_codes": {
+    "0": "none",
+    "1": "closing contact",
+    "2": "opening contact",
+    "241": "closing full force",
+    "242": "opening full force"
+  },
+  "note": "Reference only. No automatic configuration writes. Offset shifts nominal position limits; negative position encoding is not documented consistently.",
+  "firmware_scope": {
+    "major": 2,
+    "minor": 4,
+    "patch_min": 5,
+    "patch_max": 255
+  },
+  "nominal_2f": {
+    "position_mm": [
+      1,
+      130
+    ],
+    "speed_max_mm_s": 240,
+    "force_percent_normal": [
+      0,
+      100
+    ]
+  }
+}

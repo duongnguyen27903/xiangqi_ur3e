@@ -1,0 +1,2 @@
+# Offline planning only; no new hardware dependency.
+scipy>=1.11,<2

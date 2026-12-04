@@ -1,0 +1,65 @@
+/* V7.26.1: one page scroll, independent top navigation, bounded images. */
+.gradio-container { max-width: 1800px !important; margin-inline: auto !important; }
+#dashboard-header {
+  position: sticky; top: 0; z-index: 20;
+  background: var(--body-background-fill, #fff);
+  padding: 8px 12px 6px; border: 1px solid var(--border-color-primary, #d5dbe3);
+  border-radius: 10px; gap: 3px !important;
+  box-shadow: 0 3px 10px rgba(22,35,50,.08);
+}
+#dashboard-brand h1 { font-size: 1.2rem; line-height: 1.25; margin: 0; letter-spacing: .03em; }
+#dashboard-brand p, #telemetry-summary p { margin: 2px 0; font-size: .8rem; }
+#dashboard-nav, #dashboard-pages { border: 0 !important; padding: 0 !important; min-width: 0 !important; }
+#dashboard-nav > :is(.tab-nav,[role="tablist"]) {
+  display: flex !important; flex-wrap: nowrap !important; overflow-x: auto !important;
+  gap: 4px; width: 100%; scrollbar-width: thin;
+}
+#dashboard-nav > :is(.tab-nav,[role="tablist"]) button {
+  flex: 1 0 auto; min-height: 36px; white-space: nowrap; font-weight: 600;
+  padding: 7px 12px; border-radius: 6px 6px 0 0;
+}
+#dashboard-nav > :is(.tab-nav,[role="tablist"]) button[aria-selected="true"] {
+  color: var(--body-text-color, #1d2939); border-bottom: 3px solid #397cba;
+  background: var(--background-fill-secondary, #eaf3fa);
+}
+/* Top Tabs contain only navigation. Right-side native panels keep the original callbacks. */
+#dashboard-nav > :is(.tabitem,[role="tabpanel"]) { display: none !important; }
+#dashboard-pages > :is(.tab-nav,[role="tablist"]) { display: none !important; }
+#dashboard-pages > :is(.tabitem,[role="tabpanel"]) { padding: 0 !important; min-width: 0; }
+#dashboard-workspace { align-items: flex-start !important; gap: 14px !important; width: 100%; }
+#dashboard-camera, #dashboard-controls { min-width: 0 !important; max-width: 100%; box-sizing: border-box; }
+#dashboard-camera { padding: 12px; border: 1px solid var(--border-color-primary, #d5dbe3); border-radius: 10px; background: var(--background-fill-primary, #fff); }
+#dashboard-controls { padding: 4px 2px 12px; }
+#dashboard-camera h3, #dashboard-controls h2 { margin-top: 0; }
+#camera-health, #arm-access-status { font-size: .85rem; }
+#dashboard-camera .small-note { font-size: .75rem; }
+#dashboard-camera .small-note p { margin: 0; }
+/* Images cannot change the column width; fullscreen is handled by a top-layer dialog. */
+:is(#camera-input,#camera-overlay,#camera-rectified,#camera-yolo,#camera-a0) { min-width: 0 !important; max-width: 100% !important; }
+:is(#camera-input,#camera-overlay,#camera-rectified,#camera-yolo,#camera-a0) :is(img,video,canvas) {
+  max-width: 100% !important; max-height: 100%; object-fit: contain;
+}
+/* Fallback for older Gradio versions that don't expose a fullscreen-button option. */
+:is(#camera-input,#camera-overlay,#camera-rectified,#camera-yolo,#camera-a0) button:is([aria-label*="ullscreen"],[title*="ullscreen"]) { display: none !important; }
+.image-zoom-button { align-self: stretch; }
+#dashboard-controls .gradio-html svg { max-width: 100%; height: auto; }
+#recognized-board table { width: min(100%, 440px); table-layout: fixed; }
+#recognized-board td { width: auto !important; height: auto !important; aspect-ratio: 1; }
+#recognized-board td img { max-width: 90%; height: auto; }
+@media (min-width: 1000px) {
+  #dashboard-workspace { flex-wrap: nowrap !important; }
+  #dashboard-camera { flex: 0 1 42% !important; }
+  #dashboard-controls { flex: 1 1 0 !important; }
+}
+@media (min-width: 1000px) and (min-height: 780px) {
+  /* Only the observation panel can stick; the controls use the ordinary page scroll. */
+  #dashboard-camera { position: sticky; top: 146px; max-height: calc(100dvh - 158px); overflow-y: auto; overscroll-behavior: contain; }
+}
+@media (max-width: 999px) {
+  #dashboard-workspace { flex-direction: column !important; }
+  #dashboard-camera, #dashboard-controls { width: 100% !important; flex: auto !important; }
+  #dashboard-header { padding: 6px; }
+  #dashboard-nav > :is(.tab-nav,[role="tablist"]) button { font-size: .8rem; padding: 6px 9px; }
+}
+
+#xiangqi-image-dialog::backdrop { background: rgba(10, 15, 22, .78); }

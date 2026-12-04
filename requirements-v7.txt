@@ -1,0 +1,7 @@
+-r requirements.txt
+-r requirements-robot.txt
+opencv-python>=4.9,<5
+pandas>=2,<3
+ultralytics==8.4.174
+
+pyserial==3.5

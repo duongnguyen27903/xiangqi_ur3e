@@ -1,0 +1,9 @@
+# Nominal contact reference; not a validated grasp height.
+contact_z_mm: 5.75
+piece_height_mm: 10.0
+# Transit height above contact; validate clearance in the real cell.
+transit_z_add_mm: 25
+# Home observed in user RTDE log; confirm actual swept route/camera clearance.
+home_q_deg: [0, -90, 0, -90, 0, 0]
+# Estimated capsule screening threshold, NOT a certified safety clearance.
+proxy_review_margin_mm: 1.0

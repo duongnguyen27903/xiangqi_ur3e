@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Xiangqi UR3e Control Center</title>
+  <link rel="stylesheet" href="/css/dashboard.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">象</div>
+      <div>
+        <h1>XIANGQI <span>UR3e</span></h1>
+        <p>Vision · Game Engine · Robot Simulation</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <label class="mode-control">Chế độ
+        <select id="executionMode">
+          <option value="simulation">Simulation – Robot ảo</option>
+          <option value="hardware">Hardware – Camera + UR3e</option>
+        </select>
+      </label>
+      <label class="setup-control">Người chơi
+        <select id="humanSideSelect">
+          <option value="r">Đỏ</option>
+          <option value="b">Đen</option>
+        </select>
+      </label>
+      <label class="setup-control" title="Khi nhập thế cờ từ camera, đây là bên đang tới lượt đi kế tiếp">Lượt hiện tại
+        <select id="firstTurnSelect">
+          <option value="r">Đỏ</option>
+          <option value="b">Đen</option>
+        </select>
+      </label>
+      <label class="setup-control">Độ khó
+        <select id="difficultySelect">
+          <option value="easy">Dễ</option>
+          <option value="medium" selected>Trung bình</option>
+          <option value="hard">Khó</option>
+        </select>
+      </label>
+      <label class="camera-input-control" title="Camera nhận diện nước đi của phe Người chơi. Áp dụng trong chế độ Simulation.">
+        <input id="cameraInputToggle" type="checkbox" checked>
+        <span>Camera input</span>
+      </label>
+      <button class="btn btn-primary" id="startFromCameraBtn" disabled title="Cần camera online và nhận diện đủ 90/90 ô">Bắt đầu từ camera</button>
+      <button class="btn btn-secondary" id="newGameBtn" title="Bắt đầu từ thế cờ khai cuộc chuẩn">Ván chuẩn</button>
+      <button class="btn btn-danger hidden" id="armBtn">ARM ROBOT</button>
+      <button class="btn btn-danger hidden" id="stopTaskBtn">Dừng task (phần mềm)</button>
+      <button class="btn btn-secondary hidden" id="recoverTaskBtn">Khôi phục sau lỗi</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="panel board-panel">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">GAME STATE</p>
+          <h2>Bàn cờ tướng</h2>
+        </div>
+        <div class="turn-chip" id="turnChip">Đỏ đi</div>
+      </div>
+      <div class="board-shell">
+        <div class="board" id="xiangqiBoard">
+          <svg id="boardSvg" viewBox="0 0 460 510" aria-hidden="true">
+            <rect x="20" y="20" width="420" height="468" fill="none" stroke="#4d2d12" stroke-width="3"/>
+            <rect x="26" y="26" width="408" height="456" fill="none" stroke="#805322" stroke-width="1.5"/>
+            <g stroke="#5b391b" stroke-width="1.6" fill="none">
+              <path d="M26 26H434 M26 77H434 M26 128H434 M26 179H434 M26 230H434 M26 281H434 M26 332H434 M26 383H434 M26 434H434 M26 482H434"/>
+              <path d="M26 26V482 M77 26V482 M128 26V230 M128 281V482 M179 26V230 M179 281V482 M230 26V230 M230 281V482 M281 26V230 M281 281V482 M332 26V230 M332 281V482 M383 26V230 M383 281V482 M434 26V482"/>
+              <path d="M179 26L281 128 M281 26L179 128 M179 383L281 482 M281 383L179 482"/>
+            </g>
+            <g fill="#5b391b" font-family="serif" font-size="24" font-weight="700" opacity=".8">
+              <text x="130" y="260" text-anchor="middle">楚 河</text>
+              <text x="330" y="260" text-anchor="middle">漢 界</text>
+            </g>
+          </svg>
+          <div id="pieceLayer" class="piece-layer"></div>
+          <div id="hitLayer" class="hit-layer"></div>
+        </div>
+      </div>
+      <div class="board-legend">
+        <span id="humanLegend"><i class="dot red"></i> Người chơi – Đỏ</span>
+        <span id="robotLegend"><i class="dot black"></i> Robot – Đen</span>
+        <span id="boardHint">Chọn cài đặt và bấm Ván mới để bắt đầu</span>
+      </div>
+      <div class="game-footer">
+        <div><span class="muted">Nguồn thế cờ</span><strong id="positionSource">Thế chuẩn</strong></div>
+        <div><span class="muted">Revision</span><strong id="revisionValue">0</strong></div>
+        <div><span class="muted">Nước đi</span><strong id="moveCount">0</strong></div>
+        <div><span class="muted">Camera snapshot</span><strong id="visionSequence">—</strong></div>
+      </div>
+    </section>
+
+    <section class="right-column">
+      <section class="panel robot-panel">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">ROBOT ACTUATOR</p>
+            <h2>Mô phỏng UR3e</h2>
+          </div>
+          <span class="status-pill status-idle" id="robotStatus">SIMULATOR READY</span>
+        </div>
+        <div class="robot-stage">
+          <svg id="robotSvg" viewBox="0 0 480 260" role="img" aria-label="Mô phỏng cánh tay robot dạng 2D">
+            <defs>
+              <linearGradient id="armGradient" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0" stop-color="#c9d5df"/><stop offset="1" stop-color="#607588"/>
+              </linearGradient>
+            </defs>
+            <path d="M12 226H468" stroke="#52616e" stroke-width="3"/>
+            <rect x="190" y="216" width="100" height="15" rx="5" fill="#34495a"/>
+            <circle cx="240" cy="207" r="18" fill="#263949" stroke="#91a4b3" stroke-width="4"/>
+            <line id="armUpper" x1="240" y1="207" x2="240" y2="120" stroke="url(#armGradient)" stroke-width="20" stroke-linecap="round"/>
+            <line id="armFore" x1="240" y1="120" x2="240" y2="55" stroke="#8ea1b1" stroke-width="16" stroke-linecap="round"/>
+            <circle id="armElbow" cx="240" cy="120" r="11" fill="#34495a" stroke="#b9c6cf" stroke-width="4"/>
+            <circle id="armWrist" cx="240" cy="55" r="8" fill="#34495a" stroke="#b9c6cf" stroke-width="3"/>
+            <g id="armGripper" transform="translate(240 55)">
+              <path d="M0 0L-7 15L-18 22 M0 0L7 15L18 22" fill="none" stroke="#e6edf2" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="0" cy="0" r="6" fill="#f59e0b"/>
+            </g>
+            <text x="18" y="24" fill="#9fb0bd" font-size="11">SCHEMATIC 2D – NOT TO SCALE</text>
+            <text x="18" y="246" fill="#9fb0bd" font-size="10">Base frame</text>
+            <circle id="targetMarker" cx="240" cy="55" r="7" fill="#f59e0b" opacity="0"/>
+          </svg>
+          <div class="robot-task-overlay" id="robotTaskOverlay">Đang chờ lệnh</div>
+        </div>
+        <div class="robot-progress"><div id="robotProgressBar"></div></div>
+        <div class="robot-details">
+          <div><span class="muted">Task</span><strong id="robotTask">—</strong></div>
+          <div><span class="muted">Phase</span><strong id="robotPhase">IDLE</strong></div>
+          <div><span class="muted">From → To</span><strong id="robotMove">—</strong></div>
+        </div>
+        <p class="small-note">Mô phỏng hiện tại là bộ giả lập chuyển động 2D theo từng pha gắp/đặt. Giao diện nhận cùng task contract mà robot UR3e thật sẽ sử dụng sau này.</p>
+      </section>
+
+      <section class="panel system-panel">
+        <div class="section-heading">
+          <div><p class="eyebrow">SYSTEM MONITOR</p><h2>Kết nối hệ thống</h2></div>
+          <span class="status-pill status-online" id="serverStatus">CONNECTING</span>
+        </div>
+        <div class="connection-grid">
+          <div class="connection-card"><span class="connection-icon">◉</span><div><strong>Camera / Python</strong><small id="cameraConnection">Chưa kết nối</small></div><i class="connection-light" id="cameraLight"></i></div>
+          <div class="connection-card"><span class="connection-icon">⚙</span><div><strong>Robot client</strong><small id="robotConnection">Simulator nội bộ</small></div><i class="connection-light" id="robotLight"></i></div>
+          <div class="connection-card"><span class="connection-icon">▦</span><div><strong>Dashboard</strong><small id="dashboardConnection">Đang kết nối</small></div><i class="connection-light online"></i></div>
+        </div>
+        <div class="vision-strip">
+          <div><span class="muted">Vision status</span><strong id="visionStatus">Đang chờ camera</strong></div>
+          <div><span class="muted">Last snapshot</span><strong id="visionTime">—</strong></div>
+        </div>
+        <div class="log-heading"><strong>Camera board snapshot (10 × 9)</strong><span class="muted">camera input / sync</span></div>
+        <div id="visionMiniBoard" class="vision-mini"><div class="log-empty">Chưa nhận snapshot.</div></div>
+        <div class="log-heading"><strong>Event log</strong><button id="clearLogBtn" class="text-button">Xóa log</button></div>
+        <div id="eventLog" class="event-log"><div class="log-empty">Chưa có sự kiện.</div></div>
+      </section>
+
+      <section class="panel history-panel">
+        <div class="section-heading"><div><p class="eyebrow">GAME</p><h2>Lịch sử nước đi</h2></div><strong id="historyCount">0</strong></div>
+        <div id="historyList" class="history-list"><div class="log-empty">Ván đấu chưa bắt đầu.</div></div>
+      </section>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status"></div>
+  <script src="/js/xiangqi.js"></script>
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>

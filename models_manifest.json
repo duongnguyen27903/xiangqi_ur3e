@@ -1,0 +1,23 @@
+[
+  {
+    "path": "onnx/pose/4_v6-0301.onnx",
+    "legacy_path": "onnx/pose/4_v6-0301.onnx",
+    "archive": "v7_model_1_corners.zip",
+    "bytes": 10704184,
+    "sha256": "fbd895d40ab81b41b8188f881866485678b7871775821aa50cfe74004a1dc796"
+  },
+  {
+    "path": "onnx/layout_recognition/nano_v3-0319.onnx",
+    "legacy_path": "onnx/layout_recognition/nano_v3-0319.onnx",
+    "archive": "v7_model_2_pieces_onnx.zip",
+    "bytes": 31101356,
+    "sha256": "da66ba9809f15127f8ae729b1755e42ee61c100c4f9979ce0ef13602ac471298"
+  },
+  {
+    "path": "models/xiangqi_piece_yolo.pt",
+    "legacy_path": "models/camera2/xiangqi_piece_yolo.pt",
+    "archive": "v7_model_3_yolo.zip",
+    "bytes": 19190298,
+    "sha256": "47f6857734ed2cd1b5f61f7f99f5f1e57daa465e512194618a1c8ccd1a994713"
+  }
+]

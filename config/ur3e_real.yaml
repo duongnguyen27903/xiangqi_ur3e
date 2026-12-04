@@ -1,0 +1,53 @@
+robot:
+  model: ur3e
+  ip: 192.168.1.10
+  backend: ur_rtde
+  # Keep this fixed for the first commissioning session. Change only if the
+  # robot is deliberately re-addressed and UR3E_CONFIRM_IP is updated too.
+
+connection:
+  timeout_s: 5.0
+  frequency_hz: 500.0
+
+# Select the path matching the REAL robot's PolyScope version.
+# remote_control: typically PolyScope 5; controller must be in Remote mode.
+# external_control_urcapx: PolyScope X; install a compatible External Control
+# URCapX and configure the same host IP / port in its Application Node.
+control:
+  # Set only after the read-only diagnostic/teach-pendant confirms the real
+  # controller software path. Keep unverified until that check is complete.
+  mode: remote_control
+  external_control:
+    ur_cap_port: 50002
+    host_ip: 192.168.1.10 # Replace with the PC Ethernet IP running robot_client.py.
+
+safety:
+  enable_motion: true
+  tcp_payload_verified: true
+  collision_review_verified: true
+  require_normal_safety_mode: true
+  notes: >-
+    Keep motion disabled until TCP and total tool payload/CoG, workcell,
+    risk assessment, E-stop, workspace limits and low-speed commissioning are
+    checked and documented by the responsible integrator.
+
+
+
+calibration:
+  # Captured read-only from actual TCP at the calibrated tool datum on the board.
+  # Include the actual end-effector and any remaining attachments in TCP/payload/collision review.
+  # All 3 poses must use the same active TCP orientation and board-plane height.
+  p00_tcp_pose_m_rad: null # row 0, col 0
+  p08_tcp_pose_m_rad: null # row 0, col 8
+  p90_tcp_pose_m_rad: null # row 9, col 0
+  normal_sign: 1 # manually verify calculated normal points AWAY from board
+
+motion:
+  # These are commissioning caps, not validated production speeds.
+  speed_m_s: 0.01
+  acceleration_m_s2: 0.03
+  approach_clearance_m: null # measure, do not guess
+  lift_clearance_m: null # measure, do not guess; >= approach clearance
+  workspace:
+    min_base_m: null # measured XYZ limits with adequate margin
+    max_base_m: null

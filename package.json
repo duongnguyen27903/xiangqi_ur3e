@@ -1,0 +1,19 @@
+{
+  "name": "xiangqi-ur3e-control-center",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Realtime Xiangqi vision, game server, robot simulation, and safety-gated UR3e RTDE adapter",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node --check server.js && node --check server/server.js && node --check server/game_manager.js && node --check server/robot_adapter.js && node --check public/js/dashboard.js && node --check public/js/xiangqi.js && node --check tests/smoke_test.js",
+    "test": "node tests/smoke_test.js",
+    "test:robot": "python -m unittest discover -s tests -p \"test_*.py\" -v"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "ws": "^8.18.0",
+    "dotenv": "^16.4.7"
+  }
+}

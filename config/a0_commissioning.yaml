@@ -1,0 +1,10 @@
+# Copy to a0_commissioning.yaml. Coordinates in robot Base, meters/radians.
+# +100mm is proposed ONLY for hover, verify physical clearance before running.
+hover_z_add_mm: 100
+# Enter actual surveyed clear TCP envelope and min travel height (all links/tool/cables must also be checked).
+workspace_min_base_m: null
+workspace_max_base_m: null
+min_safe_tcp_z_m: null
+# Actual TCP offset from Installation > TCP (not Tool Position in Move tab).
+# Convert mm to m, leave rotation vector in radians. Must match TCP used for 4 measurements.
+expected_tcp_offset_m_rad: null

@@ -1,0 +1,8 @@
+# V7.12: legacy null values are resolved automatically from four measured P poses.
+# Actual TCP supplied by operator (m/rad). Checked against controller before motion.
+expected_tcp_offset_m_rad: [0, 0, 0.175, 0, 0, 0]
+hover_z_add_mm: 100
+# Optional overrides; null means narrow board-hover test envelope, NOT safety certification.
+workspace_min_base_m: null
+workspace_max_base_m: null
+min_safe_tcp_z_m: null

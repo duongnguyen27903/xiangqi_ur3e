@@ -1,0 +1,21 @@
+# Example only. Measure/calibrate these values before any physical robot motion.
+board:
+  rows: 10
+  cols: 9
+  grid_spacing_x_mm: null
+  grid_spacing_y_mm: null
+  origin_board_mm: [null, null, null]
+
+frames:
+  robot_base: "base"
+  board: "xiangqi_board"
+  tool: "tool0"
+
+heights_mm:
+  safe_approach: null
+  pick_surface: null
+  lifted_piece: null
+
+# A full 4x4 transform from board frame to robot base frame must be measured.
+# Do not fill with guessed values.
+transform_base_from_board: null

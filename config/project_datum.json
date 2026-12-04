@@ -1,0 +1,6 @@
+{
+  "tcp_contact_reference_z_mm": 5.75,
+  "source": "operator_declared_project_standard",
+  "definition": "Base Z of TCP at fingertip-to-board contact, as declared by operator",
+  "scope": "reference_and_reporting_only"
+}

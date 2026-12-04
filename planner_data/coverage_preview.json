@@ -1,0 +1,642 @@
+{
+  "registration_id": "7767acceef2a556e66c780cca129f16694c70250cfd2183a54be1f21173d28b3",
+  "work_z_add_mm": 20,
+  "preview_cells": 90,
+  "total_cells": 90,
+  "rows": [
+    {
+      "source": "A0",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 30,
+      "min_proxy_gap_mm": 10.034,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "A1",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 10.011,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "A2",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.98,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "A3",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.944,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "A4",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.906,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "A5",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.865,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "A6",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 9.821,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "A7",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 9.775,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "A8",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 9.728,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "B0",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 10.028,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "B1",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.999,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "B2",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.964,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "B3",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.926,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "B4",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.883,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "B5",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.836,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "B6",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 9.785,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "B7",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 9.727,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "B8",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 9.663,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "C0",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 10.021,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "C1",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.989,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "C2",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.952,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "C3",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.91,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "C4",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.864,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "C5",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 9.811,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "C6",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 9.751,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "C7",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 9.68,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "C8",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 10.16,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "D0",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 10.015,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "D1",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.982,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "D2",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.943,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "D3",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.899,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "D4",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.849,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "D5",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 9.793,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "D6",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 9.725,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "D7",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 9.64,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "D8",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 10.179,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "E0",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 10.013,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "E1",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.978,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "E2",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.938,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "E3",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.893,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "E4",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.842,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "E5",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 9.782,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "E6",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 9.71,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "E7",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.616,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "E8",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 150,
+      "min_proxy_gap_mm": 1.803,
+      "closest_proxy_pair": "shoulder/tool"
+    },
+    {
+      "source": "F0",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 9.733,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "F1",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.801,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "F2",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.863,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "F3",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.923,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "F4",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.981,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "F5",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 10.039,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "F6",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 10.097,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "F7",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 10.15,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "F8",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 150,
+      "min_proxy_gap_mm": 2.698,
+      "closest_proxy_pair": "shoulder/tool"
+    },
+    {
+      "source": "G0",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 9.727,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "G1",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.795,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "G2",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.857,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "G3",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.916,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "G4",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.974,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "G5",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 10.031,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "G6",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 10.087,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "G7",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 10.14,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "G8",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.524,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "H0",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 9.714,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "H1",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.783,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "H2",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.844,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "H3",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.903,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "H4",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.959,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "H5",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 10.014,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "H6",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 10.067,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "H7",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 10.118,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "H8",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.587,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "I0",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 9.694,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "I1",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.765,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "I2",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.826,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "I3",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.883,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "I4",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.937,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "I5",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 9.989,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "I6",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 10.04,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "I7",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 10.087,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "I8",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 10.129,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "J0",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 30,
+      "min_proxy_gap_mm": 9.664,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "J1",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 9.74,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "J2",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.801,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "J3",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.857,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "J4",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.909,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "J5",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 100,
+      "min_proxy_gap_mm": 9.959,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "J6",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 10.006,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "J7",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 10.049,
+      "closest_proxy_pair": "tool/plane"
+    },
+    {
+      "source": "J8",
+      "status": "proxy_preview_found",
+      "transit_z_add_mm": 75,
+      "min_proxy_gap_mm": 10.087,
+      "closest_proxy_pair": "tool/plane"
+    }
+  ],
+  "motion_authorized": false,
+  "native_path_validated": false,
+  "real_collision_validated": false,
+  "notice": "OFFLINE ONLY: nominal UR3e geometry, estimated capsule sizes, unknown real gripper/obstacles; not a validated collision-free path, not a robot program, not authorized for motion."
+}

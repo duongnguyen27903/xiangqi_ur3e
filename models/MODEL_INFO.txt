@@ -1,0 +1,35 @@
+Uploaded YOLO checkpoint inspection
+===================================
+File: models/xiangqi_piece_yolo.pt
+Detected format: PyTorch ZIP checkpoint
+Framework metadata: Ultralytics 8.4.174
+Model architecture metadata: YOLO11s DetectionModel
+Task: detect
+Model YAML: yolo11s.yaml
+Training image size: 640
+Training arguments metadata: epochs=60, batch=16, optimizer=AdamW
+Checkpoint date metadata: 2026-10-09
+
+Class count: 15
+Class order (must not be reordered):
+0  black_advisor
+1  black_cannon
+2  black_chariot
+3  black_elephant
+4  black_general
+5  black_horse
+6  black_pawn
+7  chessboard
+8  red_advisor
+9  red_cannon
+10 red_chariot
+11 red_elephant
+12 red_general
+13 red_horse
+14 red_pawn
+
+The V7 vision YOLO adapter maps the 14 piece names to the existing game codes:
+black_* -> b_* ; red_* -> r_*.
+The chessboard class is excluded from pick-target detections by default.
+
+Important: this is checkpoint metadata only. Validate overhead Camera 1 inference. Run setup_once.bat. No motion commands.

@@ -1,0 +1,12 @@
+# Provisional vision thresholds; validate against physical hardware.
+# Raw SimCC score retained for legacy config only; never gates preview or lock.
+min_corner_score: 0.30
+max_corner_drift_px: 5
+stable_frames: 1
+# Keep one browser webcam source. No OpenCV VideoCapture or RealSense.
+yolo:
+  weights: models/xiangqi_piece_yolo.pt
+  confidence: 0.45
+  image_size: 640
+# Intrinsics optional for preview; use matching Camera 1 calibration before measurement.
+intrinsics_file: null
