@@ -8,7 +8,6 @@ Keep the existing project assets beside this file:
 """
 
 import base64
-import importlib.util
 import inspect
 import json
 import os
@@ -103,13 +102,8 @@ pick_place=PickPlace(registration,hover,board_test,gripper)
 # Never load a route authority from preview JSON or a dashboard flag.
 hardware_cycle=HardwareCycle(pick_place,work_lock)
 if (ROOT / 'robot_controller/commissioned_authority.py').is_file():
-    authority_path = ROOT / 'robot_controller/commissioned_authority.py'
-    authority_spec = importlib.util.spec_from_file_location('_commissioned_authority', authority_path)
-    if authority_spec is None or authority_spec.loader is None:
-        raise ImportError(f'Cannot load commissioned authority: {authority_path}')
-    authority_module = importlib.util.module_from_spec(authority_spec)
-    authority_spec.loader.exec_module(authority_module)
-    hardware_cycle.authority = authority_module.build_authority(pick_place)
+    from robot_controller.commissioned_authority import build_authority
+    hardware_cycle.authority = build_authority(pick_place)
 precision_preview=PrecisionPreview(registration,hover,board_test)
 
 reachability = ReachabilitySurvey(registration,hover,board_test)
